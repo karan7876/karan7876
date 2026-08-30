@@ -1,7 +1,7 @@
 # Hii 👋 I'm Karan Thakur
 
 ## 👩‍💻 About Me
-- 🎓 
+- 🎓 BCA (Bachelor of Computer Applications)
 - 🌱 Currently exploring *Cybersecurity, **Machine Learning, and **Quantum Computing*  
 - 💻 Skilled in *C++, HTML, CSS*  
 - 📊 Passionate about Research & Development  
